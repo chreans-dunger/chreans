@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://chreans.de/sitemap.xml

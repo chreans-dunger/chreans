@@ -1,0 +1,345 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ChrEAnS · Historische Häuser in Sachsen, modern gedacht</title>
+<link rel="icon" href="favicon.png">
+<link rel="canonical" href="https://chreans.de/">
+<meta name="description" content="ChrEAnS aus Burgstädt: historische Häuser, modern gedacht. Wohnungen, Räume für Pflege und Medizin, Partner für Investoren und Handwerk in Sachsen.">
+<link rel="stylesheet" href="fonts.css">
+<style>
+/* VOICE  gutes Stadthotel im Denkmal: ruhig, maßgeschneidert, mit einem frechen Futter
+   IDEA   der Maßanzug: dunkler Stoff, feine Naht, Sandstein der Fassade, als Fries ein echtes Fassadendetail, am Kragen eine kleine Rokoko-Muschel
+   PICTURE Fassadenaufriss in feinen Sandsteinlinien über Quadermauerwerk, die rote Linie aus dem Logo steigt darüber, Muschel krönt den Turm
+   COLOUR Anthrazit, warmes Weiß, Sandstein, ChrEAnS-Rot; Fassadenfoto Lofts Taura als Duoton-Fries
+   TYPE   Cormorant Garamond für Titel, Manrope für Text, Barlow Condensed nur im Handwerk-Bereich
+   LAYOUT Laptop: Titel links unten im Bild, Aufriss rechts über die volle Höhe; Handy: Titel, Bild, Knöpfe */
+:root{color-scheme:dark;--bg:#141517;--bg2:#1b1c1f;--ink:#ece7df;--mute:#a8a39b;--sand:#b9a383;--sandd:#6d604d;--line:#34322f;--red:#c0262b;--redt:#e2484c}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:80px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.65 Manrope,system-ui,sans-serif;overflow-x:clip}
+img{max-width:100%;display:block}
+a{color:inherit}
+h1,h2,h3{font-family:"Cormorant Garamond",Georgia,serif;font-weight:600;line-height:1.05;letter-spacing:-.01em;text-wrap:balance;margin:0}
+h1{font-size:clamp(46px,6.6vw,92px)}
+h2{font-size:clamp(34px,4.4vw,56px)}
+h3{font-size:27px}
+p{margin:0 0 1em}
+.wrap{max-width:1240px;margin:0 auto}
+.band{padding:clamp(48px,7vw,104px) max(5vw,16px)}
+.draft{background:#2b2416;color:#f0dfb4;font-size:14px;padding:8px max(5vw,16px)}
+.futter{height:clamp(44px,6vw,72px);background:url(fassade-taura.jpg) center 42%/cover;border-top:1px solid var(--sandd);border-bottom:1px solid var(--sandd)}
+.fries{position:relative;margin:0;height:clamp(52px,7vw,88px);background:var(--img) center 45%/cover;border-top:1px solid var(--sandd);border-bottom:1px solid var(--sandd)}
+.fries figcaption{position:absolute;right:max(5vw,16px);bottom:6px;font-size:12.5px;color:#ece7df;background:rgba(20,21,23,.72);padding:2px 9px;letter-spacing:.01em}
+.fries.vorher{filter:none}
+@media(max-width:640px){.fries figcaption{font-size:11px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:calc(100% - 24px);right:12px;bottom:4px}}
+.naht{height:1px;background:linear-gradient(90deg,transparent,var(--sand) 20%,var(--sand) 80%,transparent);opacity:.6}
+header{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;gap:20px;flex-wrap:wrap;padding:12px max(5vw,16px);max-width:1340px;margin:0 auto}
+.nav img{height:38px;width:auto}
+.nav nav{display:flex;gap:4px 22px;flex-wrap:wrap;margin-left:auto;font-weight:500;font-size:15px;letter-spacing:.01em}
+.nav nav a{text-decoration:none;padding:8px 0;border-bottom:1px solid transparent;color:var(--mute)}
+.nav nav a:hover{color:var(--ink);border-color:var(--sand)}
+.btn{display:inline-flex;align-items:center;gap:10px;min-height:48px;padding:0 24px;border-radius:0;font-weight:600;font-size:15px;text-decoration:none;border:1px solid var(--sand);background:transparent;color:var(--ink);cursor:pointer;font-family:Manrope,sans-serif}
+.btn.red{background:var(--red);border-color:var(--red);color:#fff}
+.btn:hover{filter:brightness(1.12)}
+.btn:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,button:focus-visible{outline:2px solid var(--sand);outline-offset:3px}
+.shell{width:44px;height:33px;color:var(--sand);display:block}
+.hero{position:relative;padding:0;overflow:hidden;background:var(--bg)}
+.hero .scene{position:absolute;inset:0}
+.hero .scene svg{width:100%;height:100%;display:block}
+.hero .txt{position:relative;max-width:1240px;margin:0 auto;padding:clamp(120px,22vw,300px) max(5vw,16px) clamp(48px,6vw,80px);display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:24px 48px;align-items:end}
+.hero .txt>div:first-child{background:linear-gradient(90deg,rgba(20,21,23,.96),rgba(20,21,23,.9) 85%,rgba(20,21,23,0));padding:24px 32px 24px 0;margin-left:-4px;position:relative;z-index:1}
+.hero h1 em{font-style:italic;color:var(--sand)}
+.lead{font-size:clamp(17px,1.5vw,20px);color:var(--ink);opacity:.86;max-width:34em}
+.ctas{display:flex;gap:12px;flex-wrap:wrap;margin-top:22px}
+.facts{border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.facts .wrap{display:grid;grid-template-columns:repeat(auto-fit,minmax(13em,1fr));gap:0}
+.facts div{padding:26px 22px;border-left:1px solid var(--line)}
+.facts div:first-child{border-left:0}
+.facts b{display:block;font:600 30px/1.1 "Cormorant Garamond",serif;color:var(--sand)}
+.facts span{font-size:14px;color:var(--mute)}
+.who{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1px;background:var(--line);margin-top:34px;border:1px solid var(--line)}
+.who a{position:relative;display:flex;flex-direction:column;gap:8px;padding:28px 24px 24px;background:var(--bg);text-decoration:none;min-height:230px;transition:background .3s}
+.who a:hover{background:var(--bg2)}
+.who a::after{content:"";position:absolute;left:24px;right:24px;bottom:0;height:2px;background:var(--sand);opacity:0;transition:opacity .3s}
+.who a:hover::after{opacity:1}
+.who .shell{width:34px;height:26px;opacity:.7}
+.who span{color:var(--mute);font-size:15px}
+.who em{margin-top:auto;font-style:normal;font-weight:600;color:var(--redt);font-size:15px}
+.split{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:36px 64px;align-items:start}
+.stone{background-color:var(--bg2);background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='240' height='96'%3E%3Cg fill='none' stroke='%23b9a383' stroke-opacity='.09'%3E%3Crect x='0.5' y='0.5' width='119' height='47'/%3E%3Crect x='120.5' y='0.5' width='119' height='47'/%3E%3Crect x='-59.5' y='48.5' width='119' height='47'/%3E%3Crect x='60.5' y='48.5' width='119' height='47'/%3E%3Crect x='180.5' y='48.5' width='119' height='47'/%3E%3C/g%3E%3C/svg%3E")}
+ul.ticks{list-style:none;padding:0;margin:0 0 1.3em}
+ul.ticks li{padding:12px 0 12px 30px;border-bottom:1px solid var(--line);position:relative}
+ul.ticks li::before{content:"";position:absolute;left:0;top:22px;width:16px;height:1px;background:var(--sand)}
+.note{font-size:14px;color:var(--mute)}
+.card{background:var(--bg);border:1px solid var(--line);padding:28px;position:relative}
+.card .shell{position:absolute;top:18px;right:18px;width:30px;height:22px;opacity:.55}
+.card .lining{position:absolute;left:0;top:0;bottom:0;width:5px}
+label{display:block;font-weight:600;font-size:14px;margin:12px 0 5px;color:var(--mute)}
+input,select{width:100%;font:16px Manrope,sans-serif;padding:11px 12px;border:1px solid var(--line);border-radius:0;background:#101113;color:var(--ink);min-height:46px}
+form .row{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:12px}
+.ok{display:none;margin-top:12px;padding:12px;border-left:3px solid var(--sand);background:#1f1d1a}
+/* Handwerk: sachlich, Baustelle, Augenhöhe */
+.bau{background:#d9d6d0;color:#1b1b1b;background-image:linear-gradient(#0000 31px,#00000010 32px),linear-gradient(90deg,#0000 31px,#00000010 32px);background-size:32px 32px}
+.bau h2,.bau h3{font-family:"Barlow Condensed",Arial Narrow,sans-serif;font-weight:800;letter-spacing:0}
+.bau h2{font-size:clamp(38px,5vw,62px)}
+.bau .tape{height:12px;background:repeating-linear-gradient(90deg,#1b1b1b 0 2px,#0000 2px 16px),#e0b31c;margin-bottom:28px;max-width:320px}
+.bau ul.ticks li{border-color:#00000022}
+.bau ul.ticks li::before{background:var(--red);height:3px}
+.bau .note{color:#4b4b4b}
+.bau .card{background:#f1efea;border-color:#00000022;color:#1b1b1b}
+.bau label{color:#4b4b4b}
+.bau input,.bau select{background:#fff;color:#1b1b1b;border-color:#00000033}
+.bau .btn.red{font-family:"Barlow Condensed",sans-serif;font-size:19px;letter-spacing:.02em}
+.bau .ok{background:#fff;color:#1b1b1b}
+.projects{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:22px;margin-top:30px}
+.p{background:var(--bg2);border:1px solid var(--line);display:flex;flex-direction:column}
+.p .ph{position:relative;aspect-ratio:4/3;background:radial-gradient(120% 90% at 70% 10%,#2e2b27,#17181a);overflow:hidden}
+.p .ph svg{position:absolute;inset:12% 12% 0;width:76%;height:88%}
+.p .ph img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform .8s ease,filter .8s ease;filter:contrast(1.05)}
+.p:hover .ph img{transform:scale(1.04);filter:contrast(1.15) brightness(1.08)}
+.p .ph small{position:absolute;left:12px;bottom:10px;font-size:12px;color:var(--mute)}
+.p .t{padding:18px 20px 22px;display:flex;flex-direction:column;gap:6px;flex:1}
+.p .o{font-size:14px;color:var(--mute)}
+.chip{align-self:flex-start;font-size:12.5px;font-weight:600;padding:3px 10px;border:1px solid var(--sand);color:var(--sand)}
+.chip.sell{background:var(--red);border-color:var(--red);color:#fff}
+.filter{display:flex;gap:8px;flex-wrap:wrap;margin-top:20px}
+.filter button{min-height:44px;padding:0 18px;border:1px solid var(--line);background:transparent;color:var(--mute);font:600 14px Manrope,sans-serif;cursor:pointer}
+.filter button[aria-pressed=true]{border-color:var(--sand);color:var(--ink)}
+.quote{position:relative;overflow:hidden}
+.quote h2{font-size:clamp(36px,5vw,66px);font-style:italic;font-weight:500}
+.quote .split{align-items:center}
+.contact{display:grid;grid-template-columns:repeat(auto-fit,minmax(16em,1fr));gap:22px;margin-top:28px}
+.contact .card b{display:block;font:600 26px "Cormorant Garamond",serif;color:var(--sand)}
+footer{font-size:14px;color:var(--mute)}
+footer .wrap{display:grid;grid-template-columns:repeat(auto-fit,minmax(14em,1fr));gap:20px;align-items:start}
+footer a{display:block;padding:4px 0;text-decoration:none}
+footer a:hover{color:var(--ink)}
+@media(max-width:900px){.who{grid-template-columns:repeat(2,minmax(0,1fr))}.split,.hero .txt{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:600px){.hero .txt>div:first-child{background:rgba(20,21,23,.72);padding:18px;margin:0 -16px}.who{grid-template-columns:minmax(0,1fr)}.who a{min-height:0}form .row{grid-template-columns:minmax(0,1fr)}.nav nav{margin-left:0;font-size:14px}.nav img{height:30px}.facts div{border-left:0;border-top:1px solid var(--line)}.hero .txt{padding-top:220px}}
+@media(prefers-reduced-motion:no-preference){#rise{stroke-dasharray:3000;stroke-dashoffset:3000;animation:draw 2.8s .4s ease-out forwards}#tip{opacity:0;animation:fade .5s 3s forwards}}
+@keyframes draw{to{stroke-dashoffset:0}}@keyframes fade{to{opacity:1}}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+<symbol id="sh" viewBox="0 0 64 48"><g fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><path d="M10 31C8 16 19 6 32 6s24 10 22 25"/><path d="M10 31c4-3 8-2 10 1M54 31c-4-3-8-2-10 1M20 32c3-3 9-3 12 0 3-3 9-3 12 0"/><path d="M32 40V8M32 40L18 11M32 40L46 11M32 40L12 20M32 40L52 20M32 40L24 8M32 40L40 8"/><path d="M10 31c-6 3-5 12 2 11 4-1 3-6 0-6M54 31c6 3 5 12-2 11-4-1-3-6 0-6"/><path d="M26 42c2 3 10 3 12 0"/></g></symbol>
+</defs></svg>
+
+<header><div class="nav">
+<a href="#start" aria-label="ChrEAnS Startseite"><img src="logo.png" alt="ChrEAnS" width="700" height="236"></a>
+<nav><a href="#projekte">Projekte</a><a href="#investoren">Investoren</a><a href="#pflege">Pflege &amp; Medizin</a><a href="#handwerk">Handwerk</a><a href="#wohnen">Wohnen</a><a href="#kontakt">Kontakt</a></nav>
+</div><div class="naht" aria-hidden="true"></div></header>
+
+<main id="start">
+<figure class="fries " style="--img:url(ap1-fassade.jpg)" aria-label="Königliches Amtsgericht Burgstädt · saniert, heute Medizin und Pflege"><figcaption>Königliches Amtsgericht Burgstädt · saniert, heute Medizin und Pflege</figcaption></figure>
+<section class="hero">
+<div class="scene" aria-hidden="true">
+<svg viewBox="0 0 1400 760" preserveAspectRatio="xMaxYMid slice">
+<defs>
+<pattern id="q" width="96" height="40" patternUnits="userSpaceOnUse"><rect width="96" height="40" fill="#1a1a1b"/><rect x=".5" y=".5" width="95" height="19" fill="none" stroke="#b9a383" stroke-opacity=".10"/><rect x="-47.5" y="20.5" width="95" height="19" fill="none" stroke="#b9a383" stroke-opacity=".10"/><rect x="48.5" y="20.5" width="95" height="19" fill="none" stroke="#b9a383" stroke-opacity=".10"/></pattern>
+<filter id="grain"><feTurbulence type="fractalNoise" baseFrequency=".9" numOctaves="2" seed="4"/><feColorMatrix values="0 0 0 0 .73 0 0 0 0 .64 0 0 0 0 .51 0 0 0 .06 0"/></filter>
+<linearGradient id="fade" x1="0" x2="1"><stop offset="0" stop-color="#141517"/><stop offset=".45" stop-color="#141517" stop-opacity=".2"/><stop offset="1" stop-color="#141517" stop-opacity="0"/></linearGradient>
+<linearGradient id="fadeB" x1="0" y1="0" x2="0" y2="1"><stop offset=".6" stop-color="#141517" stop-opacity="0"/><stop offset="1" stop-color="#141517"/></linearGradient>
+<pattern id="win" width="44" height="64" patternUnits="userSpaceOnUse"><path d="M10 58V22a12 12 0 0 1 24 0v36z" fill="none" stroke="#b9a383" stroke-opacity=".55" stroke-width="1.2"/><path d="M22 10v48M10 34h24" stroke="#b9a383" stroke-opacity=".3"/></pattern>
+</defs>
+<rect width="1400" height="760" fill="url(#q)"/>
+<rect width="1400" height="760" filter="url(#grain)"/>
+<g fill="none" stroke="#b9a383" stroke-width="1.3">
+<rect x="700" y="260" width="560" height="500" stroke-opacity=".7"/>
+<rect x="700" y="260" width="560" height="500" fill="url(#win)" stroke="none"/>
+<path d="M690 260h580M690 248h580" stroke-opacity=".7"/>
+<g stroke-opacity=".45"><path d="M760 260v500M840 260v500M1120 260v500M1200 260v500"/></g>
+<rect x="930" y="120" width="100" height="140" stroke-opacity=".8" fill="#141517"/>
+<circle cx="980" cy="178" r="30" stroke-opacity=".9"/><path d="M980 178v-20M980 178l13 7" stroke-opacity=".9"/>
+<path d="M918 120h124M930 120l-14-22h128l-14 22" stroke-opacity=".8"/>
+<path d="M944 98l10-30 26-12 26 12 10 30" stroke-opacity=".6"/>
+</g>
+<use href="#sh" x="950" y="20" width="60" height="45" color="#c0262b"/>
+<rect width="1400" height="760" fill="url(#fade)"/>
+<rect width="1400" height="760" fill="url(#fadeB)"/>
+<polyline id="rise" points="700,640 760,560 820,430 930,430 980,60 1030,430 1160,430 1260,330 1360,250" fill="none" stroke="#ff3b3f" stroke-width="7" style="filter:drop-shadow(0 0 6px rgba(255,59,63,.55))" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon id="tip" points="1392,226 1350,236 1372,266" fill="#ff3b3f" style="filter:drop-shadow(0 0 6px rgba(255,59,63,.55))"/>
+</svg>
+</div>
+<div class="txt">
+<div>
+<h1>Alle sagten: <em>DAS</em> geht nicht.</h1>
+<p class="lead" style="margin-top:18px">Dann kam einer, der wusste das nicht, und hat's gemacht. Wir geben historischen Häusern in Sachsen ein zweites Leben: mit der Ruhe eines guten Hotels, der Sorgfalt eines Maßschneiders und dem Tempo eines Unternehmens, das heute baut.</p>
+<div class="ctas"><a class="btn red" href="#investoren">Projektpartner werden</a><a class="btn" href="#wohnen">Wohnung finden</a></div>
+</div>
+<div></div>
+</div>
+</section>
+<figure class="fries vorher" style="--img:url(fassade-taura.jpg)" aria-label="Lofts Taura · Fabrik von 1928, vor der Sanierung"><figcaption>Lofts Taura · Fabrik von 1928, vor der Sanierung</figcaption></figure>
+
+<section class="facts"><div class="wrap">
+<div><b>30 Jahre</b><span>Projektentwicklung mit Andreas Scholz</span></div>
+<div><b>Burgstädt</b><span>Firmensitz im ehemaligen Königlichen Amtsgericht</span></div>
+<div><b>Chemnitz bis Leipzig</b><span>Erzgebirge, Mittelsachsen, Sächsische Schweiz</span></div>
+<div><b>Denkmal trifft Moderne</b><span>Umnutzung, Sanierung, Neubau, Verkauf</span></div>
+</div></section>
+
+<section class="band"><div class="wrap">
+<svg class="shell" aria-hidden="true"><use href="#sh"/></svg>
+<h2 style="margin-top:14px">Wobei wir zusammenkommen</h2>
+<div class="who">
+<a href="#investoren"><svg class="shell" aria-hidden="true"><use href="#sh"/></svg><h3>Investoren</h3><span>Für Gründer mit frischem Kapital und für Familienunternehmen mit langem Atem</span><em>Gespräch anfragen →</em></a>
+<a href="#pflege"><svg class="shell" aria-hidden="true"><use href="#sh"/></svg><h3>Pflege &amp; Medizin</h3><span>Räume für Intensivpflege, Tagespflege und Praxis, gebaut mit Hotelcharakter</span><em>Standort anfragen →</em></a>
+<a href="#handwerk"><svg class="shell" aria-hidden="true"><use href="#sh"/></svg><h3>Handwerk</h3><span>Zuverlässige Betriebe für Sanierung und Ausbau, auf Augenhöhe</span><em>Partnerbetrieb werden →</em></a>
+<a href="#wohnen"><svg class="shell" aria-hidden="true"><use href="#sh"/></svg><h3>Wohnen</h3><span>Lofts und Wohnungen im Denkmal, zum Kaufen und Mieten</span><em>Angebote ansehen →</em></a>
+</div>
+</div></section>
+
+<section class="band stone" id="investoren"><div class="wrap split">
+<div>
+<h2>Kapital, Köpfe und Ideen für die Heimat</h2>
+<p>Viele Häuser in Sachsen stehen leer, obwohl sie gebraucht werden: als Wohnung, als Pflegeplatz, als Praxis. Wir suchen Partner, die solche Projekte mit uns voranbringen. Ob Sie seit Jahrzehnten unternehmerisch tätig sind oder gerade Ihr erstes Projekt suchen: Hier zählt, was Sie einbringen.</p>
+<ul class="ticks">
+<li>Projekte, die Sie vor Ort ansehen können, vom Rohbau bis zur Übergabe</li>
+<li>Ein Ansprechpartner, der jedes Baudetail kennt: Andreas Scholz</li>
+<li>Bautenstände mit Datum, offen auch dann, wenn es mal hakt</li>
+<li>Raum für eigene Ideen: Nutzungskonzepte, Gestaltung, neue Wege der Finanzierung</li>
+</ul>
+<p class="note">Diese Seite ist kein Angebot zum Erwerb von Beteiligungen. Konkrete Möglichkeiten besprechen wir vertraulich im persönlichen Gespräch.</p>
+</div>
+<div class="card"><svg class="shell" aria-hidden="true"><use href="#sh"/></svg>
+<h3>Vertrauliches Gespräch mit Andreas Scholz</h3>
+<form data-topic="Investoren" data-ok="Danke. Andreas Scholz meldet sich persönlich bei Ihnen.">
+<label for="i-name">Name</label><input id="i-name" name="Name" required autocomplete="name">
+<div class="row"><div><label for="i-tel">Telefon</label><input id="i-tel" name="Telefon" type="tel" autocomplete="tel"></div><div><label for="i-mail">E-Mail</label><input id="i-mail" name="E-Mail" type="email" required autocomplete="email"></div></div>
+<label for="i-art">Wie möchten Sie sich einbringen?</label>
+<select id="i-art" name="Beteiligung"><option>Mit Kapital</option><option>Mit Arbeitskraft / Know-how</option><option>Mit einer eigenen Projektidee</option><option>Erst einmal kennenlernen</option></select>
+<input type="text" name="_honey" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px;width:1px;height:1px"><p class="note" style="margin:14px 0 0;font-size:13px">Ihre Angaben verwenden wir nur zur Bearbeitung Ihrer Anfrage. Mehr in der <a href="datenschutz.html">Datenschutzerklärung</a>.</p>
+<button class="btn red" style="margin-top:18px">Gespräch anfragen</button>
+<div class="ok" role="status"></div>
+</form></div>
+</div></section>
+
+<section class="band" id="pflege"><div class="wrap split">
+<div>
+<h2>Pflege mit dem Gefühl von Zuhause</h2>
+<p>Wir planen und bauen gemeinsam mit Pflegediensten: Wohnungen für die außerklinische Intensivpflege, Tagespflege, Praxis- und Therapieflächen. Mit dem Anspruch eines guten Hotels: Licht, Ruhe, kurze Wege für das Personal und Räume, in denen sich Menschen wohlfühlen.</p>
+<ul class="ticks">
+<li><b>Burgstädt, Ahnataler Platz 1:</b> das ehemalige Königliche Amtsgericht mit Apotheke, Sanitätshaus, Krankenkasse und Tagespflege für Intensiv- und Heimbeatmungspflege</li>
+<li><b>Chemnitz, Quartier Adelsberg:</b> Umbau mit Tagespflege, Therapie und Wohnungen für die Intensivpflege</li>
+<li><b>Hainichen, Marktterrassen:</b> Neubau am Markt, barrierefrei, mit Flächen für Gewerbe und Medizin</li>
+</ul>
+</div>
+<div class="card"><svg class="shell" aria-hidden="true"><use href="#sh"/></svg>
+<h3>Sie suchen einen Standort?</h3>
+<form data-topic="Pflege &amp; Medizin" data-ok="Danke. Wir prüfen, welches Haus zu Ihrem Bedarf passt, und rufen Sie an.">
+<label for="p-dienst">Pflegedienst / Praxis</label><input id="p-dienst" name="Pflegedienst/Praxis" required>
+<div class="row"><div><label for="p-art">Bedarf</label><select id="p-art" name="Bedarf"><option>Intensivpflege-WG</option><option>Tagespflege</option><option>Praxis / Therapie</option><option>Büro / Verwaltung</option></select></div><div><label for="p-region">Region</label><input id="p-region" name="Region" placeholder="z. B. Chemnitz"></div></div>
+<label for="p-kontakt">Telefon oder E-Mail</label><input id="p-kontakt" name="Kontakt" required>
+<input type="text" name="_honey" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px;width:1px;height:1px"><p class="note" style="margin:14px 0 0;font-size:13px">Ihre Angaben verwenden wir nur zur Bearbeitung Ihrer Anfrage. Mehr in der <a href="datenschutz.html">Datenschutzerklärung</a>.</p>
+<button class="btn red" style="margin-top:18px">Standort anfragen</button>
+<div class="ok" role="status"></div>
+</form></div>
+</div></section>
+
+<figure class="fries " style="--img:url(pirna-gelaender.jpg)" aria-label="Lofts am Schlosspark Pirna · Treppengeländer, saniert"><figcaption>Lofts am Schlosspark Pirna · Treppengeländer, saniert</figcaption></figure>
+<section class="band bau" id="handwerk"><div class="wrap split">
+<div>
+<h2>An Ihnen hängt alles</h2>
+<p>Ein Haus wird so gut wie die Betriebe, die es bauen. Wir suchen zuverlässige Handwerker aus der Region für Sanierung, Umbau und Ausbau, für einzelne Aufträge oder auf Dauer. Wir arbeiten auf Augenhöhe: Sie bleiben Ihr eigener Chef, wir halten Ihnen den Rücken frei.</p>
+<ul class="ticks">
+<li>Projekte in der Region über mehrere Jahre</li>
+<li>Ein fester Ansprechpartner auf der Baustelle</li>
+<li>Klare Leistungsbeschreibung, Nachträge schriftlich vor der Ausführung</li>
+<li>Rechnungen elektronisch, je Projektgesellschaft</li>
+</ul>
+<p class="note">Unsere Allgemeinen Geschäftsbedingungen für Bauleistungen senden wir Ihnen mit der ersten Anfrage zu.</p>
+</div>
+<div class="card">
+<h3 style="font-size:30px">Partnerbetrieb werden</h3>
+<form data-topic="Handwerk" data-ok="Danke. Wir melden uns, sobald ein passendes Projekt ansteht.">
+<label for="h-firma">Firma</label><input id="h-firma" name="Firma" required autocomplete="organization">
+<div class="row"><div><label for="h-gewerk">Gewerk</label><select id="h-gewerk" name="Gewerk"><option>Rohbau / Maurer</option><option>Zimmerer / Dach</option><option>Elektro</option><option>Sanitär / Heizung</option><option>Trockenbau / Putz</option><option>Maler / Boden</option><option>Fenster / Metallbau</option><option>Steinmetz / Restaurierung</option><option>Außenanlagen</option><option>Anderes</option></select></div><div><label for="h-frei">Frei ab</label><input id="h-frei" name="Frei ab" type="month"></div></div>
+<div class="row"><div><label for="h-region">Region</label><input id="h-region" name="Region" placeholder="z. B. Mittelsachsen"></div><div><label for="h-tel">Telefon</label><input id="h-tel" name="Telefon" type="tel" required></div></div>
+<input type="text" name="_honey" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px;width:1px;height:1px"><p class="note" style="margin:14px 0 0;font-size:13px">Ihre Angaben verwenden wir nur zur Bearbeitung Ihrer Anfrage. Mehr in der <a href="datenschutz.html">Datenschutzerklärung</a>.</p>
+<button class="btn red" style="margin-top:18px">Als Partner melden</button>
+<div class="ok" role="status"></div>
+</form></div>
+</div></section>
+
+<section class="band" id="projekte"><div class="wrap">
+<svg class="shell" aria-hidden="true"><use href="#sh"/></svg>
+<h2 style="margin-top:14px">Unsere Häuser</h2>
+<div class="filter" role="group" aria-label="Projekte filtern"><button aria-pressed="true" data-f="alle">Alle</button><button aria-pressed="false" data-f="sell">Kaufen &amp; mieten</button><button aria-pressed="false" data-f="ref">Fertig</button><button aria-pressed="false" data-f="dev">In Entwicklung</button></div>
+<div class="projects" id="plist"></div>
+</div></section>
+
+<section class="band stone" id="wohnen"><div class="wrap">
+<h2>Wohnen im Denkmal, Erstbezug</h2>
+<div class="split" style="margin-top:26px">
+<div class="card"><span class="chip sell">Letzte Einheiten</span><h3 style="margin-top:12px">Lofts Taura</h3><p>Ehemalige Trikotagenfabrik von 1928, Sachsens erster Stahlbeton-Gleitbau. 30 Lofts von rund 21 bis 184 m², zum Selbstnutzen oder als Kapitalanlage.</p><a class="btn red" href="#kontakt">Exposé anfordern</a></div>
+<div class="card"><span class="chip sell">Miete &amp; Kauf</span><h3 style="margin-top:12px">Vier Jahreszeiten, Burgstädt</h3><p>Zwei Gründerzeithäuser in der Friedrich-Wagner-Straße, umfassend saniert: 14 Wohnungen unterschiedlicher Größe in ruhiger, zentraler Lage.</p><a class="btn" href="#kontakt">Besichtigung vereinbaren</a></div>
+</div>
+<p class="note" style="margin-top:18px">Vermietung und Verkauf vor Ort mit Ferry Schubert. Die Verwaltung der Häuser übernehmen Schubert + MOW und teilweise ChrEAnS selbst.</p>
+</div></section>
+
+<section class="band quote"><div class="wrap split">
+<h2>Weitergeleitet wird hier nichts. Geprüft wird alles.</h2>
+<div><svg class="shell" aria-hidden="true" style="color:var(--red)"><use href="#sh"/></svg><p style="margin-top:14px">Andreas Scholz entwickelt seit 30 Jahren Immobilien. Er reicht nicht weiter, was Architekten liefern, sondern prüft und überwacht jede Planung bis ins Baudetail. Bei ChrEAnS hat jedes Projekt ein Gesicht, und Sie sprechen direkt mit ihm.</p><a class="btn red" href="#kontakt">Andreas Scholz kennenlernen</a></div>
+</div></section>
+
+<section class="band stone" id="kontakt"><div class="wrap">
+<h2>Sprechen Sie uns an</h2>
+<div class="contact">
+<div class="card"><b>Andreas Scholz</b>Geschäftsführung<br><a href="tel:+491729551692">+49 172 9551692</a><br><a href="mailto:gl@chreans.de">gl@chreans.de</a></div>
+<div class="card"><b>Stephanie Dunger</b>Prokuristin<br><a href="tel:+4915117264809">+49 151 17264809</a><br><a href="mailto:dunger@chreans.de">dunger@chreans.de</a></div>
+<div class="card"><b>ChrEAnS-Gruppe</b>Ahnataler Platz 1<br>09217 Burgstädt<br>Termine nach Vereinbarung</div>
+</div>
+</div></section>
+</main>
+
+<footer><figure class="fries " style="--img:url(pirna-rotunde.jpg)" aria-label="Lofts am Schlosspark Pirna · Treppenhaus mit Kronleuchter"><figcaption>Lofts am Schlosspark Pirna · Treppenhaus mit Kronleuchter</figcaption></figure><div class="band"><div class="wrap">
+<div><svg class="shell" aria-hidden="true"><use href="#sh"/></svg><p style="margin-top:10px">ChrEAnS: Projektentwicklung, Umnutzung &amp; Sanierung, Vermietung &amp; Verkauf in Sachsen.</p></div>
+<div><a href="#investoren">Für Investoren</a><a href="#pflege">Für Pflegedienste</a><a href="#handwerk">Für Handwerker</a><a href="#wohnen">Wohnen</a></div>
+<div><a href="impressum.html">Impressum</a><a href="datenschutz.html">Datenschutz</a><span style="display:block;padding:4px 0">© LOFT Real Estate GmbH, Burgstädt</span></div>
+</div></div><div class="naht" aria-hidden="true"></div></footer>
+
+<script>
+{
+const P=[
+{n:"Lofts Taura",o:"Taura bei Chemnitz",t:"Trikotagenfabrik von 1928 wird zu 30 Lofts",s:"sell",c:"Letzte Einheiten",k:"fab",i:"skizze-taura.jpg"},
+{n:"Vier Jahreszeiten",o:"Burgstädt",t:"Zwei Gründerzeithäuser, 14 Wohnungen",s:"sell",c:"Miete & Kauf",k:"town",i:"skizze-jahreszeiten.jpg"},
+{n:"Lofts am Schlosspark",o:"Pirna",t:"Speisehaus der Nachkriegsmoderne, heute Loftwohnungen",s:"sell",c:"Miete & Kauf",k:"mod",i:"skizze-pirna.jpg"},
+{n:"Königliches Amtsgericht",o:"Burgstädt",t:"Medizin, Tagespflege und Büros, voll vermietet",s:"ref",c:"Fertig",k:"court",i:"skizze-amtsgericht.jpg"},
+{n:"Marktterrassen",o:"Hainichen",t:"Neubau am Markt, Gewerbe und Medizin",s:"ref",c:"Fertig",k:"town",i:"skizze-marktterrassen.jpg"},
+{n:"Quartier Adelsberg",o:"Chemnitz",t:"Umbau für Tagespflege, Therapie und Intensivpflege",s:"dev",c:"Im Bau",k:"mod"},
+{n:"TIVOLI",o:"Olbernhau",t:"Konzert- und Ballhaus mit Areal im Erzgebirge",s:"dev",c:"In Entwicklung",k:"court",i:"skizze-tivoli.jpg"},
+{n:"Studentisches Wohnen",o:"Mittweida",t:"Neubau im Hochschulviertel",s:"dev",c:"In Planung",k:"mod"},
+{n:"Rittergut Kohren-Sahlis",o:"Frohburg",t:"Rittergut mit Rokokopark, Förderer gesucht",s:"dev",c:"In Entwicklung",k:"fab",i:"skizze-rittergut.jpg"}];
+const L='fill="none" stroke="#b9a383" stroke-width="1.4"';
+const ico={
+fab:`<g ${L}><rect x="20" y="70" width="200" height="110"/><rect x="95" y="20" width="50" height="50"/><circle cx="120" cy="42" r="12"/><path d="M40 170v-40a10 10 0 0 1 20 0v40M80 170v-40a10 10 0 0 1 20 0v40M140 170v-40a10 10 0 0 1 20 0v40M180 170v-40a10 10 0 0 1 20 0v40"/></g>`,
+town:`<g ${L}><rect x="30" y="70" width="180" height="110"/><path d="M20 72L120 26 220 72"/><path d="M50 100h20v30H50zM110 100h20v30h-20zM170 100h20v30h-20zM50 145h20v30H50zM170 145h20v30h-20zM110 145h20v35h-20z"/></g>`,
+mod:`<g ${L}><rect x="15" y="90" width="210" height="90"/><path d="M8 90h224"/><path d="M40 90v90M75 90v90M110 90v90M145 90v90M180 90v90"/></g>`,
+court:`<g ${L}><rect x="20" y="80" width="200" height="100"/><path d="M10 82L120 36 230 82"/><rect x="98" y="60" width="44" height="120"/><path d="M110 180v-30a10 10 0 0 1 20 0v30"/></g>`};
+const esc=v=>String(v).replace(/[&<>"']/g,m=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[m]));
+const list=document.getElementById('plist');
+const render=f=>{list.innerHTML=P.filter(p=>f==="alle"||p.s===f).map(p=>`<article class="p"><div class="ph">${p.i?`<img src="${p.i}" alt="Skizze ${esc(p.n)}">`:`<svg viewBox="0 0 240 180" aria-hidden="true">${ico[p.k]}</svg>`}<small>${p.i?"Skizze":"Skizze folgt"}</small></div><div class="t"><span class="chip ${p.s==='sell'?'sell':''}">${esc(p.c)}</span><h3>${esc(p.n)}</h3><span class="o">${esc(p.o)}</span><span>${esc(p.t)}</span></div></article>`).join('')};
+render("alle");
+document.querySelectorAll('.filter button').forEach(b=>b.addEventListener('click',()=>{document.querySelectorAll('.filter button').forEach(x=>x.setAttribute('aria-pressed',x===b));render(b.dataset.f)}));
+const EP='https://formsubmit.co/ajax/13105c5248d9d733be2c1adcc2b6c216';
+document.querySelectorAll('form').forEach(f=>f.addEventListener('submit',async e=>{e.preventDefault();
+const o=f.querySelector('.ok'),b=f.querySelector('button');
+if(f._honey&&f._honey.value)return;
+const d=Object.fromEntries(new FormData(f));delete d._honey;
+d._subject='Homepage-Anfrage: '+f.dataset.topic;d.Bereich=f.dataset.topic;d._template='table';d._captcha='false';
+const em=d['E-Mail']||'';if(em)d._replyto=em;
+b.disabled=true;o.style.display='block';o.textContent='Wird gesendet …';
+try{const r=await fetch(EP,{method:'POST',headers:{'Content-Type':'application/json',Accept:'application/json'},body:JSON.stringify(d)});
+const j=await r.json().catch(()=>({}));
+if(!r.ok||String(j.success)!=='true')throw 0;
+o.textContent=f.dataset.ok;f.reset()}
+catch(x){o.innerHTML='Das hat leider nicht geklappt. Bitte schreiben Sie uns an <a href="mailto:gl@chreans.de">gl@chreans.de</a> oder rufen Sie an: <a href="tel:+491729551692">+49 172 9551692</a>.'}
+finally{b.disabled=false}}));
+}
+</script>
+</body>
+</html>
